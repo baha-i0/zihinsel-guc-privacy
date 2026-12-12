@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "citteki-civiler",
+      "url": "https://baha-i0.github.io/zihinsel-guc-privacy/kissa/citteki-civiler.mp4",
+      "poster": "https://baha-i0.github.io/zihinsel-guc-privacy/kissa/citteki-civiler.jpg",
+      "langs": ["tr"],
+      "title": { "tr": "Çitteki çiviler" },
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "ciftcinin-ati",
+      "url": "https://baha-i0.github.io/zihinsel-guc-privacy/kissa/ciftcinin-ati.mp4",
+      "poster": "https://baha-i0.github.io/zihinsel-guc-privacy/kissa/ciftcinin-ati.jpg",
+      "langs": ["tr"],
+      "title": { "tr": "Çiftçinin atı" },
+      "publishedAt": "2026-12-05"
+    }
+  ]
+}
